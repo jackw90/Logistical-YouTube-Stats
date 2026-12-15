@@ -1260,6 +1260,42 @@
           "subscribers": 122000
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "recorded_at": "2026-12-15T17:04:08.081237+00:00",
+      "channels": [
+        {
+          "channel_id": "UCSlOWj_ZiUUqAyLBQ5pAaHQ",
+          "channel": "Logistical",
+          "views": 6478049,
+          "subscribers": 18100
+        },
+        {
+          "channel_id": "UCtuiEWmLhVjeuLbSDuCtnvA",
+          "channel": "Kokoplays MB",
+          "views": 42754233,
+          "subscribers": 123000
+        },
+        {
+          "channel_id": "UC7HxHIlGFNmN8fMlQw-TO2A",
+          "channel": "FallenShogun Gaming",
+          "views": 5803030,
+          "subscribers": 14100
+        },
+        {
+          "channel_id": "UC9p5xJotzMEsFqPu91sqXpw",
+          "channel": "VonGalactic",
+          "views": 3525935,
+          "subscribers": 26700
+        },
+        {
+          "channel_id": "UCnEXVvo2uWTgIIeHHG-fAZQ",
+          "channel": "Spektator",
+          "views": 6191083,
+          "subscribers": 122000
+        }
+      ]
     }
   ]
 }
